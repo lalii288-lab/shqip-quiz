@@ -35,7 +35,7 @@ jobs:
       - name: Install dependencies
         run: npm install
       - name: Prepare web assets
-        run:  
+        run:  |
           mkdir -p www
           cp index.html
           logo-shqip-quiz.png www/
