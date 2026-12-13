@@ -34,11 +34,12 @@ jobs:
 
       - name: Install dependencies
         run: npm install
+
       - name: Prepare web assets
-        run:  |
+        run: |
           mkdir -p www
-          cp index.html
-          logo-shqip-quiz.png www/
+          cp index.html www/
+          cp logo-shqip-quiz.png www/
 
       - name: Add Android platform
         run: npx cap add android
